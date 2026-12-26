@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import seed from "./seed.js";
 import { HttpError } from "./http.js";
+import { isHosted } from "./env.js";
 
 const url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
 const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
@@ -53,7 +54,7 @@ function local(command, key, a, b) {
 
 export async function db(...command) {
   if (url && token) return redis(...command);
-  if (process.env.VERCEL) throw new HttpError(500, "Database is not connected. Add Upstash Redis in Vercel Storage.");
+  if (isHosted()) throw new HttpError(500, "Database is not connected. Set the Upstash Redis variables.");
   return local(...command);
 }
 

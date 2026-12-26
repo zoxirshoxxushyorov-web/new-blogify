@@ -24,6 +24,14 @@ git remote add origin https://github.com/USERNAME/blogify.git
 git push -u origin main
 ```
 
+## Render'ga chiqarish
+1. upstash.com da bepul Redis baza oching, REST bo'limidan URL va tokenni oling.
+2. render.com da New → Web Service → shu repozitoriy.
+   - Build Command: `npm ci --include=dev && npm run build`
+   - Start Command: `npm start`
+   - Instance Type: Free
+3. Environment Variables: `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, `ADMIN_PASSWORD` (8+ belgi), `AUTH_SECRET` (32+ belgi).
+
 ## Vercel'ga chiqarish
 1. vercel.com → Add New → Project → `blogify` repozitoriyni import qiling (Framework: Vite) → Deploy.
 2. Loyiha → Storage → Upstash Redis (bepul tarif) yarating va loyihaga ulang. `KV_REST_API_URL` va `KV_REST_API_TOKEN` o'zi qo'shiladi (prefiks qo'ymang).

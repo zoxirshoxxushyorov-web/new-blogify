@@ -1,11 +1,12 @@
 import { createHmac, randomBytes, scryptSync, timingSafeEqual } from "node:crypto";
 import { HttpError } from "./http.js";
+import { isHosted } from "./env.js";
 
-// Vercel'da maxfiy qiymatlar faqat Environment Variables'dan olinadi
+// Hostingda maxfiy qiymatlar faqat Environment Variables'dan olinadi
 function env(name, devValue, min) {
   const value = process.env[name];
-  if (process.env.VERCEL) {
-    if (!value || value.length < min) throw new HttpError(500, `Set ${name} (at least ${min} characters) in Vercel.`);
+  if (isHosted()) {
+    if (!value || value.length < min) throw new HttpError(500, `Set ${name} (at least ${min} characters) in the hosting settings.`);
     return value;
   }
   return value || devValue;
