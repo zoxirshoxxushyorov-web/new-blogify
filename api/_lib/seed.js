@@ -1,0 +1,87 @@
+// Baza bo'sh bo'lganda bir marta yoziladigan boshlang'ich postlar
+export default [
+  {
+    "id": "1",
+    "title": "The Future of Web Development",
+    "excerpt": "Exploring the latest trends and technologies shaping the future of web development in 2024.",
+    "category": "Technology",
+    "status": "Published",
+    "author": "John Doe",
+    "ownerId": "admin",
+    "cover": "tech",
+    "hasImage": false,
+    "content": "The landscape of web development is constantly evolving, and 2024 promises to bring exciting new changes that will shape how we build and interact with web applications.\n\n## The Rise of Modern Frameworks\nThe rise of modern frameworks like React, Vue, and Svelte has revolutionized how developers approach building user interfaces. These tools provide powerful abstractions that make it easier to create complex, interactive applications while maintaining clean and maintainable code.\n\n## Performance and User Experience\nWeb performance has become more critical than ever. Users expect lightning-fast load times and smooth interactions. Modern web development focuses heavily on optimizing performance through techniques like code splitting, lazy loading, and efficient caching strategies.\n\n## The Rise of AI Integration\nArtificial intelligence is becoming increasingly integrated into web applications, from chatbots and recommendation systems to advanced analytics and personalization features. This trend is only expected to grow as AI technologies become more accessible.\n\n## Web3 and Decentralization\nThe concept of Web3 and decentralized applications is gaining traction. Blockchain technology is being explored for various use cases beyond cryptocurrency, including identity management, content distribution, and more.\n\n## Conclusion\nThe future of web development is bright and full of possibilities. By staying up-to-date with the latest technologies and best practices, developers can create amazing experiences that push the boundaries of what's possible on the web.",
+    "createdAt": "2025-11-20T12:00:00.000Z",
+    "updatedAt": "2025-11-20T12:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Mastering Productivity",
+    "excerpt": "Proven strategies and tools to boost your productivity and achieve your goals faster.",
+    "category": "Productivity",
+    "status": "Published",
+    "author": "Jane Smith",
+    "ownerId": "admin",
+    "cover": "productivity",
+    "hasImage": false,
+    "content": "Productivity is not about doing more things — it is about doing the right things with focus. Small changes in how you plan and work can lead to big results over time.\n\n## Start With Clear Goals\nEvery productive day starts with knowing what matters most. Break big goals into small, specific tasks and decide on the top three things you want to finish before the day ends.\n\n## Protect Your Focus\nNotifications and constant context switching are the biggest enemies of deep work. Try time-blocking your calendar and working in focused 50-minute sessions followed by short breaks.\n\n## Use the Right Tools\nA simple task manager, a calendar and a note-taking app are often all you need. The best tool is the one you actually use every day, so keep your system simple.\n\n## Rest Is Part of the Work\nSleep, movement and breaks are not a waste of time. Rested people make better decisions, solve problems faster and stay motivated for longer.\n\n## Conclusion\nMastering productivity is a journey, not a destination. Experiment with these strategies, keep what works for you and build habits that make progress feel natural.",
+    "createdAt": "2025-11-18T12:00:00.000Z",
+    "updatedAt": "2025-11-18T12:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "Design Principles That Matter",
+    "excerpt": "Essential design principles every creator should know to build stunning user experiences.",
+    "category": "Design",
+    "status": "Published",
+    "author": "Alex Johnson",
+    "ownerId": "admin",
+    "cover": "design",
+    "hasImage": false,
+    "content": "Great design is not only about looking good. It is about communicating clearly and making products easy and enjoyable to use.\n\n## Visual Hierarchy\nSize, color and spacing guide the eye. The most important element on the page should be the easiest to notice, while supporting details stay quietly in the background.\n\n## Consistency\nUsing the same colors, fonts and components across a product builds trust. Users learn the interface once and can then move through it without thinking.\n\n## White Space\nEmpty space is not wasted space. Generous spacing makes content easier to read and gives every element room to breathe.\n\n## Accessibility\nGood design works for everyone. Sufficient color contrast, readable font sizes and clear focus states make your product usable by more people.\n\n## Conclusion\nThese principles are simple, but applying them consistently is what separates average interfaces from stunning user experiences.",
+    "createdAt": "2025-11-15T12:00:00.000Z",
+    "updatedAt": "2025-11-15T12:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "title": "Building Scalable Applications",
+    "excerpt": "Learn how to architect and build applications that can scale to millions of users.",
+    "category": "Technology",
+    "status": "Published",
+    "author": "John Doe",
+    "ownerId": "admin",
+    "cover": "tech",
+    "hasImage": false,
+    "content": "Scalability is the ability of an application to handle growth — more users, more data and more features — without falling apart.\n\n## Plan the Architecture\nSeparate your application into clear layers and modules. A well-structured codebase is easier to grow, test and hand over to new developers.\n\n## Cache Everything You Can\nCaching frequently requested data in memory or at the edge dramatically reduces the load on your servers and keeps response times low.\n\n## Scale Horizontally\nInstead of buying one bigger server, run several smaller instances behind a load balancer. This approach is cheaper and keeps the app online if one instance fails.\n\n## Measure and Monitor\nYou cannot improve what you do not measure. Logs, metrics and alerts help you find bottlenecks before your users notice them.\n\n## Conclusion\nScalable applications are built step by step. Start simple, measure constantly and improve the parts that really need it.",
+    "createdAt": "2025-11-12T12:00:00.000Z",
+    "updatedAt": "2025-11-12T12:00:00.000Z"
+  },
+  {
+    "id": "5",
+    "title": "The Art of Remote Work",
+    "excerpt": "Tips and best practices for thriving in a remote work environment.",
+    "category": "Productivity",
+    "status": "Published",
+    "author": "Jane Smith",
+    "ownerId": "admin",
+    "cover": "productivity",
+    "hasImage": false,
+    "content": "Remote work gives us freedom and flexibility, but it also requires new habits to stay productive, connected and healthy.\n\n## Create a Dedicated Workspace\nA quiet corner with a good chair, a desk and natural light helps your brain switch into work mode — and out of it when the day is done.\n\n## Over-communicate\nIn a remote team nobody can see what you are doing. Share progress regularly, write clear messages and do not be afraid to ask questions.\n\n## Keep a Routine\nStart and finish work at similar times every day. A predictable routine protects your personal time and prevents burnout.\n\n## Stay Connected\nShort video calls, virtual coffee breaks and team chats keep relationships strong even when everyone is in a different city.\n\n## Conclusion\nRemote work is a skill. With the right environment, communication and routine, you can be happier and more productive than ever.",
+    "createdAt": "2025-11-10T12:00:00.000Z",
+    "updatedAt": "2025-11-10T12:00:00.000Z"
+  },
+  {
+    "id": "6",
+    "title": "Color Theory in Digital Design",
+    "excerpt": "Understanding how color affects user perception and behavior in digital products.",
+    "category": "Design",
+    "status": "Published",
+    "author": "Alex Johnson",
+    "ownerId": "admin",
+    "cover": "design",
+    "hasImage": false,
+    "content": "Color is one of the most powerful tools a designer has. It sets the mood, guides attention and can even influence decisions.\n\n## The Color Wheel\nComplementary, analogous and triadic color schemes give you a reliable starting point for creating harmonious palettes.\n\n## Psychology of Color\nBlue feels calm and trustworthy, red creates urgency and green is linked to growth. Choose colors that match the message of your product.\n\n## Contrast and Readability\nText must stand out from its background. Always check contrast ratios so that content stays readable for every user.\n\n## Using a Primary Color\nPick one strong primary color for actions like buttons and links. Using it consistently teaches users where to click.\n\n## Conclusion\nThoughtful use of color makes digital products more beautiful, more usable and more memorable.",
+    "createdAt": "2025-11-08T12:00:00.000Z",
+    "updatedAt": "2025-11-08T12:00:00.000Z"
+  }
+];

@@ -1,0 +1,48 @@
+.admin { display: flex; min-height: 100vh; }
+.side { width: 240px; flex-shrink: 0; position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: 24px; padding: 20px 14px; border-right: 1px solid var(--line); }
+.side small { color: var(--muted); }
+.side nav { display: grid; gap: 6px; flex: 1; align-content: start; }
+.side nav a, .logout { padding: 10px 12px; border-radius: 8px; color: var(--text-2); }
+.side nav a.active { background: var(--soft); color: var(--primary); }
+.logout { border: 0; background: none; text-align: left; cursor: pointer; font: inherit; }
+.admin-main { flex: 1; min-width: 0; padding: 32px; max-width: 1100px; margin: 0 auto; }
+.admin-main > p { color: var(--muted); margin: 4px 0 24px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 16px; margin-bottom: 24px; }
+.panel { border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.panel b { display: block; font-size: 26px; }
+.panel > span { color: var(--muted); }
+.table-wrap { overflow-x: auto; }
+.table-wrap table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.table-wrap th, .table-wrap td { text-align: left; padding: 12px 8px; border-bottom: 1px solid var(--line); }
+.table-wrap td:last-child { white-space: nowrap; }
+.table-wrap a { color: var(--primary); margin-right: 12px; }
+.del { border: 0; background: none; color: #dc2626; cursor: pointer; font: inherit; }
+.editor { display: grid; grid-template-columns: 1fr 280px; gap: 24px; align-items: start; }
+.editor > div { display: grid; gap: 16px; }
+.editor label { display: grid; gap: 6px; font-weight: 500; font-size: 14px; }
+.editor input, .editor textarea, .editor select { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+.editor textarea { min-height: 360px; resize: vertical; }
+@media (max-width: 800px) {
+  .admin { flex-direction: column; }
+  .side { width: 100%; height: auto; position: static; border-right: 0; border-bottom: 1px solid var(--line); }
+  .side nav { display: flex; flex-wrap: wrap; }
+  .admin-main { padding: 20px; width: 100%; }
+  .editor { grid-template-columns: 1fr; }
+}
+/* Telefonda jadval kartochkalarga aylanadi */
+@media (max-width: 800px) {
+  .table-wrap thead { display: none; }
+  .table-wrap table, .table-wrap tbody, .table-wrap tr, .table-wrap td { display: block; width: 100%; }
+  .table-wrap tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .table-wrap td { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border: 0; text-align: right; overflow-wrap: anywhere; }
+  .table-wrap td::before { content: attr(data-label); color: var(--muted); text-align: left; }
+  .table-wrap td:last-child { justify-content: flex-end; }
+  .table-wrap td:last-child::before { margin-right: auto; }
+  .editor { grid-template-columns: minmax(0, 1fr); }
+  .editor input, .editor textarea, .editor select { font-size: 16px; }
+}
+.editor > * { min-width: 0; }
+.editor img { max-width: 100%; border-radius: 8px; }
+.editor input[type="file"] { max-width: 100%; }
+.side small { display: block; }
+.table-wrap td:first-child { overflow-wrap: anywhere; }
